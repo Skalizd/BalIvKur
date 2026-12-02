@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import type { Product } from '../types/product'
 
 const formatPrice = new Intl.NumberFormat('ru-RU', {
@@ -19,7 +20,7 @@ export default function ProductCard({ product }: { product: Product }) {
   return (
     <article className="card">
       <p className="category">{product.category}</p>
-      <h3>{product.title}</h3>
+      <h3><Link to={`/product/${product.id}`}>{product.title}</Link></h3>
       <p className="description">{product.description}</p>
       <p className="price">
         <strong>{formatPrice.format(product.price)}</strong>

@@ -145,3 +145,32 @@ h1 {
 .unavailable {
   color: #8d2d29;
 }
+
+.header {
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding: 10px 0;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.menu a {
+  padding: 6px 9px;
+  border-radius: 6px;
+  color: #224d9a;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a[aria-current="page"] {
+  background: #e6eefc;
+}
+
+.card h3 a,
+.intro a {
+  color: #224d9a;
+}
