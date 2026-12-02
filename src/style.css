@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f7fb;
+  color: #172033;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+header {
+  background: white;
+  border-bottom: 1px solid #dce3ef;
+}
+
+.container {
+  width: min(1050px, calc(100% - 36px));
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 65px;
+}
+
+.brand {
+  color: #224d9a;
+  font-size: 24px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+main {
+  padding: 28px 0 40px;
+}
+
+.intro {
+  background: #e6eefc;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(26px, 5vw, 36px);
+}
+
+.intro p {
+  margin-top: 6px;
+}
+
+.section-title {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 22px 0 12px;
+}
+
+.section-title span, .category, .description {
+  color: #46546b;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.filters label {
+  display: grid;
+  gap: 4px;
+}
+
+.filters input[type="search"], select {
+  max-width: 100%;
+  min-height: 38px;
+  padding: 5px 8px;
+  border: 1px solid #aebbd2;
+  border-radius: 6px;
+  background: white;
+  font: inherit;
+}
+
+.filters .checkbox {
+  display: flex;
+  align-items: center;
+  min-height: 38px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(255px, 100%), 1fr));
+  gap: 12px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #dce3ef;
+  border-radius: 10px;
+  background: white;
+}
+
+.category, .card-footer {
+  font-size: 14px;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 20px;
+}
+
+.price del {
+  font-size: 14px;
+  color: #46546b;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.available {
+  color: #17613c;
+}
+
+.unavailable {
+  color: #8d2d29;
+}
